@@ -1,6 +1,7 @@
-ThingsPanel Open-Meteo 气象连接器
+ThingsPanel Open-Meteo连接器
 
-本项目按 GPL-3.0-only 发布，许可证全文见 LICENSE。
+本连接器由 ThingsPanel 项目独立实现，采用 Apache License 2.0，许可全文见 LICENSE。
+该许可适用于连接器代码。使用外部服务和数据时，请遵守服务提供方的条款。
 
-参考项目：Feiyudevs/MiHomeHub，参考提交 a73bd5937b8a4578ea0eda41739b5fb4fdfba292。
-指定本地上游位置为 ../../upstream/Services/Weather/WeatherData。开发时该位置未能在工作磁盘中找到，因此本连接器未复制或改写该目录中的文件。连接器驱动和模拟器是本项目新增实现，修改声明为新增 ThingsPanel Open-Meteo 只读适配、校验逻辑、测试和模拟服务。
+接口文档
+https://open-meteo.com/en/docs
