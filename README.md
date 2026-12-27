@@ -1,5 +1,7 @@
 # ThingsPanel Open-Meteo 气象连接器
 
+[在 ThingsPanel 资源中心查看Open-Meteo 当前天气的接入说明](https://r.thingspanel.cn/marketplace/plugins/device/open-meteo)
+
 将 Open-Meteo Forecast API 的当前天气只读接入 ThingsPanel。首版一个接入点对应一个经纬度位置，支持发现和周期采集。无需 API 密钥，不提供写入、控制或预报时间序列设备。
 
 ## 配置
@@ -34,4 +36,4 @@ GOMAXPROCS=2 go test -tags tpsim ./...
 
 ## 许可
 
-GPL-3.0-only，见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。参考项目和上游路径可见 NOTICE。上游指定目录在当前工作磁盘中不可见，因此未声称对其内容做了代码级对照。
+GPL-3.0-only，见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。参考项目和上游路径可见 NOTICE。未对上游实现逐行比对。
