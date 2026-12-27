@@ -1,0 +1,14 @@
+{
+  "config": {
+    "source_id": "open-meteo-sim",
+    "latitude": 39.9,
+    "longitude": 116.4,
+    "location_name": "模拟北京",
+    "timezone": "Asia/Shanghai",
+    "endpoint": "http://sim-open-meteo:8080/v1/forecast",
+    "timeout_ms": 1000
+  },
+  "remote_id": "weather-39p9000-116p4000",
+  "expected": {"temperature_2m": 23.4, "relative_humidity_2m": 56},
+  "boundary": "仅本目录 HTTP 模拟器返回的固定当前天气响应；不代表真实地点或实时气象"
+}
